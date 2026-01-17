@@ -27,6 +27,8 @@ This repository contains my verified certifications in **Data Analytics, SQL, Py
 
 ## ☁️ Oracle Cloud & AI Certifications
 - **Oracle Cloud Infrastructure 2025 Certified Data Science Professional**
+   ![Certificate](data science oracle.png)
+
 - **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**
 
 ---
